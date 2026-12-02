@@ -1,0 +1,104 @@
+{
+ "format": "gongbang-dist",
+ "version": "2.7.9.03",
+ "python": true,
+ "cleaned": true,
+ "files": [
+  {
+   "path": "00_프로그램/v2.7.9.03/gongbang_server.py",
+   "sha1": "93c2cd0e009a02f3fd81e364b303add5d46af6f7"
+  },
+  {
+   "path": "00_프로그램/v2.7.9.03/작가공방.html",
+   "sha1": "3c560ffabcc2e51f1d5888f957c1ab47dd4e7a60"
+  },
+  {
+   "path": "00_프로그램/v2.7.9.03/바깥.html",
+   "sha1": "7c935537b276e4649b30d23fd206d2df24ce4a50"
+  },
+  {
+   "path": "작가공방.exe",
+   "sha1": "48d0a34bb93a32c8e99c21efac0167270928c475"
+  },
+  {
+   "path": "08_인수인계문서/01 프로젝트 도입 가이드.md",
+   "sha1": "fa0dc7f30f542980b31fda0f9ca5596ac4185ec6"
+  },
+  {
+   "path": "08_인수인계문서/02 검증 요청 쓰는 법.md",
+   "sha1": "4af555087302147e38bc3f853ba4b3e85544bf35"
+  },
+  {
+   "path": "08_인수인계문서/03 부서 만드는 법.md",
+   "sha1": "e4b700e9658148634e56e6ab204d57357e20ecbe"
+  },
+  {
+   "path": "08_인수인계문서/04 프로젝트 지침(작가님몫).md",
+   "sha1": "194e96166158284181bf77ff4cb98c670243468b"
+  },
+  {
+   "path": "08_인수인계문서/05 부서와 탭 요청서 쓰는 법.md",
+   "sha1": "14aa396f2c9c7153e904bd30ed33233b95e8511a"
+  },
+  {
+   "path": "08_인수인계문서/06 전달 쓰는 법.md",
+   "sha1": "e6be092abe29060d8f910ae1115b3f487ff102e0"
+  },
+  {
+   "path": "08_인수인계문서/07 작가전담이 하는 일.md",
+   "sha1": "e27ef22ebe8a1e741e5c5ac466b620ad56132f3d"
+  },
+  {
+   "path": "08_인수인계문서/08 이용허가서 쓰는 법.md",
+   "sha1": "94ba0a81b5466fac6df2eebfe1f01e3d6487f59c"
+  },
+  {
+   "path": "10_MCP/_읽어주세요.txt",
+   "sha1": "ac5f2f27aa25f2fb16ce50af3d7e9828374db863"
+  },
+  {
+   "path": "10_MCP/gongbang_mcp.py",
+   "sha1": "3dd14a21d9faf6cc2f8608fe7cca56e3f6e14d21"
+  },
+  {
+   "path": "11_캐릭터 프리셋/_읽어주세요 — 캐릭터 프리셋 가이드.md",
+   "sha1": "063d5efdc8df3311495df7b170dec56c7fbdc250"
+  },
+  {
+   "path": "06_부서 묶음/_읽어주세요.txt",
+   "sha1": "e287c45054db3cd8d1a0cf04554fb66e33e7f7b3"
+  },
+  {
+   "path": "작가공방 사용 방법.html",
+   "sha1": "00437b8cd77c6b9b913ebe8207b00202dd5b8141"
+  },
+  {
+   "path": "LICENSE.txt",
+   "sha1": "ec65ba7ade97045572d5df9fae01b3073f035844"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/00_처음 차례 — 먼저 읽기.md",
+   "sha1": "a050043aa93e9fd9a47006f9aef9b86a42f8c303"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/01_안내 친구 치우.md",
+   "sha1": "a4f61abb4bdf768dc71260ae8e3c292a9d2e2cd3"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/02_메인 방 — 첫 연동 메시지.md",
+   "sha1": "6eca6f59fe2c9992a1664d80b9e036d5a6fe935d"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/03_팀원 방 — 첫 한 줄.md",
+   "sha1": "a56f1ed90823202544fde09212ac676e56fe1cca"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/04_MCP 잇기 (고르면).md",
+   "sha1": "e5ff631291faf5e8df0f08b80c1d2ae4a490b451"
+  },
+  {
+   "path": "01_처음 시작 (담당 AI에게 보낼 글)/05_날마다 하는 말.md",
+   "sha1": "92a4f9fee36951414d69656ff53a8535a2912a1a"
+  }
+ ]
+}
