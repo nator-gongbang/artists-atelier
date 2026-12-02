@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The bundled Python runtime in the release zip (00_프로그램/python) is not
-covered by this license. Its own license texts are included in that folder
-(LICENSE_PYTHON.txt and _라이선스/).
-
-The name "작가공방" / "Artist's Atelier" and its icon are not licensed under
-the MIT License above.
